@@ -28,7 +28,3 @@ Terminal missions are solved by *reading the right file*: the answer sent to the
 ## Folders
 `backend/app/{api,core,models,schemas,services,database,websocket}` · `frontend/src/{components,pages,game,services,store,data,terminal}` · `tools/` (sprite and sound generators).
 Regenerate sprites: `python3 tools/make_sprites.py` (needs Pillow).
-
-## Differences from the original proposal
-- Native WebSocket instead of Socket.IO (FastAPI supports it directly).
-- Worlds use a background image plus generated sprites instead of a Tiled map; swap in Tiled maps later if wanted.
